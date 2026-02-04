@@ -5,6 +5,8 @@ Date: 2026-02-04
 ## Goal
 Apply the Blue-Pro-type visual tokens (palette, typography, soft shadows) to Car-Accident-test while keeping all layouts, content, and step flow intact.
 
+**Note:** This update includes a major UI visual overhaul (token-level re-skin across the entire interface).
+
 ## Design Decisions
 - Typography: Use Inter + Noto Sans TC for the global sans stack; keep a system mono stack for numeric badges.
 - Color system: Define `primary`, `background`, `surface`, `secondary`, `muted`, and `border` tokens and map existing stone/red classes to these tokens.
