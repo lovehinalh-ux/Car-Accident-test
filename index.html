@@ -60,29 +60,44 @@
     </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap"
     rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['"Noto Sans TC"', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'monospace'],
+            sans: [
+              'Inter',
+              'Noto Sans TC',
+              '-apple-system',
+              'BlinkMacSystemFont',
+              'Microsoft JhengHei',
+              'PingFang TC',
+              'sans-serif'
+            ],
+            mono: [
+              'ui-monospace',
+              'SFMono-Regular',
+              'Menlo',
+              'Monaco',
+              'Consolas',
+              'Liberation Mono',
+              'Courier New',
+              'monospace'
+            ],
           },
           colors: {
-            safety: {
-              orange: '#FF5F00',
-              yellow: '#FFD600',
-              black: '#111111',
-              white: '#F0F0F0',
-              blue: '#0047AB',
-            }
+            primary: '#C97A2B',
+            background: '#F5E6D3',
+            surface: '#FFF9F0',
+            secondary: '#3A2A1E',
+            muted: '#8A6F55',
+            border: '#E6D5C3',
           },
           boxShadow: {
-            'hard': '4px 4px 0px 0px #111111',
-            'hard-lg': '8px 8px 0px 0px #111111',
-            'hard-xl': '12px 12px 0px 0px #111111',
+            'soft': '0 8px 20px rgba(58, 42, 30, 0.12)',
+            'soft-xl': '0 18px 40px rgba(58, 42, 30, 0.18)',
           }
         }
       }
@@ -90,27 +105,24 @@
   </script>
   <style>
     body {
-      font-family: 'Noto Sans TC', sans-serif;
-      background-color: #F0F0F0;
-      /* Dotted grid background */
-      background-image: radial-gradient(#ccc 1px, transparent 1px);
-      background-size: 20px 20px;
+      font-family: 'Inter', 'Noto Sans TC', sans-serif;
+      background-color: #F5E6D3;
       min-height: 100vh;
-      color: #111;
+      color: #3A2A1E;
     }
 
     .bg-hazard-stripes {
       background: repeating-linear-gradient(45deg,
-          #FFD600,
-          #FFD600 10px,
-          #111 10px,
-          #111 20px);
+          #C97A2B,
+          #C97A2B 10px,
+          #3A2A1E 10px,
+          #3A2A1E 20px);
     }
 
     .glass-panel {
-      background: rgba(255, 255, 255, 0.9);
+      background: rgba(255, 249, 240, 0.92);
       backdrop-filter: blur(10px);
-      border: 3px solid #111;
+      border: 2px solid #E6D5C3;
     }
   </style>
   <script type="importmap">
